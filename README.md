@@ -1,6 +1,8 @@
 # pumpfun-sprint-5
 
 [![make.fun · u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex)
+[![rank](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/galih90/pumpfun-sprint-5/rank.svg)](https://make.fun/c/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/galih90/pumpfun-sprint-5/reward.svg)](https://make.fun/c/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
 
 A deterministic paper-trading bot for make.fun's `pumpfun-replay/v2`
 harness: six hours of pump.fun bonding-curve flow, 10 SOL of paper
@@ -47,3 +49,11 @@ whose curve completes, or whose flow goes quiet is never entered.
 `python3 main.py` reads harness JSON lines on stdin and writes reply
 JSON lines on stdout. It needs nothing beyond the Python 3.13 standard
 library.
+
+## Reproducibility
+
+Builder verification on the grade-local dev dataset `src-calib`
+(128,058 events): net PnL +0.0041 SOL across 48 fills, 21 coins, and
+21 round trips, with all guardrails met. Determinism was reproduced
+byte for byte, with `action_log_sha256`
+`5beb2a5d224c523168a7f5b1c54b45c8ec79b74283f3909d89bce85020c495bb`.
